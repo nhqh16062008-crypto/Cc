@@ -1,0 +1,29 @@
+{
+  "name": "sunwin-tx-collector",
+  "version": "1.0.0",
+  "description": "SUNWIN TX Collector & Predictor - Thu thập dữ liệu và dự đoán kết quả Tài Xỉu",
+  "main": "sunphhuy.js",
+  "scripts": {
+    "start": "node sunphhuy.js",
+    "dev": "nodemon sunphhuy.js"
+  },
+  "keywords": [
+    "sunwin",
+    "tx",
+    "tai-xiu",
+    "predictor",
+    "collector",
+    "cau"
+  ],
+  "author": "SunWin TX",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
